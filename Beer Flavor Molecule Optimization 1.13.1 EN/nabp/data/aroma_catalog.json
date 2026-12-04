@@ -1,0 +1,61 @@
+{
+  "sources": {
+    "castro2015": {"url":"https://doi.org/10.1002/jib.219","matrix":"beer literature thresholds; analytical methods SBSE/SPME","tables":[1,2,3]},
+    "piornos2019": {"url":"https://doi.org/10.1016/j.foodres.2019.04.034","matrix":"model alcohol-free beer","table":2,"range":"adjusted logistic regression and adjusted BET estimates"},
+    "brendel2020": {"url":"https://doi.org/10.1002/ffj.3609","matrix":"commercial alcohol-free beer","table":3},
+    "takoi2009": {"url":"https://brewingscience.de/index.php/brewingscience/article/download/474/372/906","matrix":"Japanese commercial beer","table":3},
+    "saison2009": {"url":"https://www.sciencedirect.com/science/article/pii/S0308814608012971","matrix":"5.12% lager; flavour/odour threshold estimates (Table 2)","table":2},
+    "habschied2023": {"url":"https://doi.org/10.3390/fermentation9080747","matrix":"Beer thresholds cited by the authors in Section 3 and Table 3; not measured for each sample","table":3},
+    "alves2020": {"url":"https://doi.org/10.1002/jib.587","matrix":"beer literature odor thresholds compiled in Table 1","table":1},
+    "ramsey2020": {"url":"https://doi.org/10.1038/s41598-020-77697-5","matrix":"lager and stout with adjusted ethanol; independent sensory and release observations"}
+  },
+  "compound_rows": [
+    ["Ethyl acetate","Fruit and solvent",{"fruit":0.45,"solvent":0.55},{"beer":[21000,30000,"alves2020"]}],
+    ["Isoamyl acetate","Banana",{"fruit":1},{"beer":[500,1700,"castro2015"]}],
+    ["Ethyl hexanoate","Apple",{"fruit":1},{"beer":[200,230,"castro2015"]}],
+    ["Myrcene","Hop and herb",{"hop":1},{"beer":[30,200,"castro2015"],"low":[76,76,"brendel2020"]}],
+    ["Benzaldehyde","Cherry and almond",{"cherry_nut":1},{"beer":[1000,2000,"castro2015"]}],
+    ["Ethyl methylpropanoate","Fruit ester",{"fruit":1},{"low":[0.34,0.34,"brendel2020"]}],
+    ["Ethyl 3-methylbutanoate","Fruit ester",{"fruit":1},{"beer":[91,91,"saison2009"],"low":[0.24,0.24,"brendel2020"]}],
+    ["Ethyl 2-methylbutanoate","Fruit ester",{"fruit":1},{"beer":[27,27,"saison2009"],"low":[0.24,0.24,"brendel2020"]}],
+    ["Linalool","Lavender",{"floral":1},{"beer":[5,5,"takoi2009"]}],
+    ["(R)-Linalool","Floral and citrus",{"floral":0.7,"citrus":0.3},{"low":[4.7,4.7,"brendel2020"]}],
+    ["Geraniol","Rose",{"floral":1},{"beer":[6,6,"takoi2009"],"low":[19,19,"brendel2020"]}],
+    ["Citronellol","Lemon and lime",{"citrus":1},{"beer":[8,8,"takoi2009"]}],
+    ["Acetaldehyde","Fruit and solvent",{"fruit":0.45,"solvent":0.55},{"beer":[1114,1114,"saison2009"],"low":[45.8,49.3,"piornos2019"]}],
+    ["2-Phenylethanol","Rose and dough",{"floral":0.8,"wort":0.2},{"beer":[125000,125000,"habschied2023"],"low":[1880,3000,"piornos2019"]}],
+    ["2-Phenylethyl acetate","Rose and honey",{"floral":1},{"beer":[3800,3800,"habschied2023"]}],
+    ["1-Propanol","Alcohol and solvent",{"solvent":1},{"beer":[800000,800000,"habschied2023"]}],
+    ["Isobutanol","Alcohol and solvent",{"solvent":1},{"beer":[100000,175000,"habschied2023"]}],
+    ["Phenylacetaldehyde","Rose and floral",{"floral":1},{"beer":[105,105,"saison2009"],"low":[5.42,6.04,"piornos2019"]}],
+    ["Isoamyl alcohol","Banana and solvent",{"fruit":0.35,"solvent":0.65},{"beer":[50000,70000,"alves2020"],"low":[89,127,"piornos2019"]}],
+    ["3-Methylbutanal","Malt and cheese",{"wort":1},{"beer":[56,56,"saison2009"],"low":[0.61,0.64,"piornos2019"]}],
+    ["2-Methylbutanal","Fruit and sweet aroma",{"fruit":1},{"beer":[45,45,"saison2009"],"low":[23.4,50.9,"piornos2019"]}],
+    ["Methional","Cooked potato",{"sulfur":1},{"beer":[4.2,4.2,"saison2009"],"low":[0.47,0.68,"piornos2019"]}],
+    ["Dimethyl sulfide","Vegetables and sulfur",{"sulfur":1},{"beer":[30,30,"habschied2023"],"low":[48.4,89.5,"piornos2019"]}],
+    ["Diacetyl","Butter and caramel",{"butter":1},{"beer":[17,17,"saison2009"],"low":[5.19,6.18,"piornos2019"]}],
+    ["2,3-Pentanedione","Butter and cream",{"butter":1},{"beer":[1000,1000,"habschied2023"],"low":[12.9,18,"piornos2019"]}],
+    ["4-Vinylguaiacol","Clove and medicinal",{"spice":1},{"low":[81.5,99.9,"piornos2019"]}],
+    ["Guaiacol","Smoke",{"spice":1},{"low":[2.10,2.51,"piornos2019"]}],
+    ["Vanillin","Vanilla and caramel",{"caramel":1},{"low":[1490,1880,"piornos2019"]}],
+    ["Acetic acid","Vinegar",{"vinegar":1},{"low":[355000,391000,"piornos2019"]}],
+    ["Hexanal","Wine-like oxidation",{"stale":1},{"beer":[88,88,"saison2009"]}],
+    ["(E)-2-Nonenal","Paper and cardboard",{"stale":1},{"beer":[0.03,0.03,"saison2009"]}],
+    ["Furfural","Bread and caramel",{"caramel":0.55,"wort":0.45},{"beer":[15157,15157,"saison2009"]}],
+    ["5-Methylfurfural","Almond and marzipan",{"cherry_nut":1},{"beer":[1174,1174,"saison2009"]}]
+  ],
+  "ethanol": {"threshold_mg_L":13000,"threshold_source":"alves2020","density_g_ml":0.7893},
+  "reference_panel": {
+    "source":"castro2015",
+    "unit":"mg/L",
+    "compounds":["Isoamyl acetate","Ethyl hexanoate","Benzaldehyde","Myrcene"],
+    "lod":{"SBSE":[0.07,0.09,0.08,0.11],"SPME":[0.17,0.17,0.23,0.21]},
+    "beers":[
+      ["lager","Commercial lager",[5.60,0.25,0.13,null],[2.60,0.20,null,null]],
+      ["ale","Commercial ale",[0.62,0.15,0.30,0.47],[0.29,null,0.24,0.38]],
+      ["wheat","Commercial wheat beer",[1.97,0.12,0.35,0.37],[0.78,null,0.24,null]],
+      ["cherry-wheat","Commercial cherry wheat beer",[1.76,0.31,37.83,null],[0.33,null,13.24,null]],
+      ["ipa","Commercial IPA",[1.11,0.24,0.30,0.56],[0.83,null,0.23,0.43]]
+    ]
+  }
+}

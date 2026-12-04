@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "project_name": "nabp 1.01",
+  "weights": {
+    "aroma": 0.25,
+    "body": 0.12,
+    "warmth": 0.2,
+    "bite": 0.05,
+    "finish": 0.05,
+    "balance": 0.13,
+    "perceived_abv": 0.2
+  },
+  "kpi": {
+    "aroma": 90,
+    "body": 85,
+    "warmth": 75,
+    "bite": 80,
+    "finish": 85,
+    "balance": 90,
+    "perceived_abv": 75,
+    "overall": 85
+  },
+  "stage_switch": {
+    "positive_below": 60,
+    "positive_recovered": 70,
+    "negative_below": 60
+  },
+  "aroma_guard": {
+    "max_total_loss_pp": 2,
+    "min_marginal_loss_pp": 0.5,
+    "gain_loss_ratio": 1
+  },
+  "alcohol_weights": {
+    "warmth": 0.3,
+    "perceived_abv": 0.3,
+    "bite": 0.1,
+    "body": 0.1,
+    "finish": 0.1,
+    "temporal": 0.1
+  },
+  "burden_weights": {
+    "relative_change": 1,
+    "stages": 0.3,
+    "cost": 0.5,
+    "difficulty": 0.5,
+    "side_effect": 0.7,
+    "regulatory": 1,
+    "aroma_damage": 2
+  },
+  "min_ranking_axes": 3
+}
+
